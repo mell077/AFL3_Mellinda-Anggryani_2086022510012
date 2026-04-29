@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Portofolio Fotografer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100 pt-5" style="background-color: #f8f9fa;">
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">My Portofolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="project.html">Project</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 pt-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold">Hubungi Saya</h1>
+            <p class="text-muted">Mari berkolaborasi dan buat sesuatu yang amazing!</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-lg-5">
+                <div class="card shadow-sm border-0 h-100 p-4">
+                    <h3 class="fw-bold mb-4">Informasi Kontak</h3>
+                    
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-3 me-3">
+                            <i class="bi bi-envelope-fill text-primary fs-4"></i>
+                        </div>
+                        <div>
+                            <p class="text-muted mb-0">Email</p>
+                            <h6 class="fw-bold">mell@example.com</h6>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-3 me-3">
+                            <i class="bi bi-telephone-fill text-primary fs-4"></i>
+                        </div>
+                        <div>
+                            <p class="text-muted mb-0">Telepon</p>
+                            <h6 class="fw-bold">+62 812-3456-7890</h6>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-3 me-3">
+                            <i class="bi bi-geo-alt-fill text-primary fs-4"></i>
+                        </div>
+                        <div>
+                            <p class="text-muted mb-0">Lokasi</p>
+                            <h6 class="fw-bold">Makassar, Indonesia</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card shadow-sm border-0 p-4">
+                    <h3 class="fw-bold mb-4">Kirim Pesan</h3>
+                    <form id="contactForm" onsubmit="validateForm(event)">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold">Nama</label>
+                            <input type="text" class="form-control p-2" id="name" placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control p-2" id="email" placeholder="nama@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-semibold">Pesan</label>
+                            <textarea class="form-control p-2" id="message" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">
+                            <i class="bi bi-send-fill me-2"></i> Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer mt-auto py-4 bg-dark border-top border-secondary">
+        <div class="container text-center">
+            <span class="text-white opacity-75">&copy; 2026 Mell Lens Photography. All Rights Reserved.</span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

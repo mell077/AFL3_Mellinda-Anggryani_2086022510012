@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Portofolio Fotografer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100 pt-5">
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Portofolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="project.html">Project</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 pt-5">
+        <h2 class="text-center mb-5">Galeri Karya</h2>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 hover-card" onclick="showImageAlert('Senja di Pantai')">
+                    <img src="https://cdn.phototourl.com/free/2026-04-29-1c3a5ff9-0632-411c-9f26-2f9867d571d2.jpg" class="card-img-top" alt="Gallery 1">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 hover-card" onclick="showImageAlert('Portrait Hitam Putih')">
+                    <img src="https://cdn.phototourl.com/free/2026-04-29-50471e24-98ee-4dc0-842d-c124f6069c2c.png" class="card-img-top" alt="Gallery 2">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 hover-card" onclick="showImageAlert('Foto Produk Kopi')">
+                    <img src="https://cdn.phototourl.com/free/2026-04-29-e7b78a32-cc8b-4543-a801-c22f22324899.png" class="card-img-top" alt="Gallery 3">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 hover-card" onclick="showImageAlert('Wedding Moment')">
+                    <img src="https://cdn.phototourl.com/free/2026-04-29-11fd8274-1cef-4dc9-8a95-5a9ffcceeec4.png" class="card-img-top" alt="Gallery 4">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 hover-card" onclick="showImageAlert('Street Photography')">
+                    <img src="https://cdn.phototourl.com/free/2026-04-29-b70a014c-94ad-472c-9989-e695cad6db5f.png" class="card-img-top" alt="Gallery 5">
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 hover-card" onclick="showImageAlert('Fashion Shoot')">
+                    <img src="https://www.image2url.com/r2/default/images/1777490507246-6a170eda-efec-4c44-9306-6ac2c53cd351.png" class="card-img-top" alt="Gallery 6">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer mt-auto">
+        <div class="container"><span>&copy; 2026 Mell Lens Photography.</span></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
